@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conteúdo sobre imagens, áudio, vídeo, legendas e uso de mídia em HTML com exemplos práticos.">
+  <title>Trabalhando com Mídias utilizando HTML</title>
+  <style>
+    body
+    {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #9e9e9e;
+      padding-left: 20px;
+    }
+    nav a
+    {
+      display: block;
+      margin: 4px 0;
+      text-decoration: none;
+      color: black;
+      margin:0px;
+      padding: 15px 5px;
+    }
+    a:hover
+    {
+      color: white;
+      background-color: darkgray;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="inicio">Trabalhando com Mídias utilizando <strong>HTML</strong></h1>
+    <hr>
+    <nav aria-label="Menu de navegação">
+      <a href="index.html">Voltar ao Menu Principal</a>
+      <a href="#o-que-sao-tags-de-midias">O que são Tags de Mídias</a>
+      <a href="#tag-img">Tag img</a>
+      <a href="#tag-audio">Tag audio</a>
+      <a href="#tag-video">Tag video</a>
+      <a href="#tag-track">Tag track</a>
+      <a href="#tag-iframe">Tag iframe</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2 id="o-que-sao-tags-de-midias">O que são Tags de Mídias</h2>
+      <p>As tags de mídias em <strong>HTML</strong> são elementos que permitem a inserção e exibição de diferentes tipos de conteúdo multimídia na página web, como imagens, vídeos e áudios.</p>
+      <p>Algumas das tags de mídias mais comuns incluem:</p>
+      <ul>
+        <li><code>&lt;img&gt;</code>: para exibir imagens.</li>
+        <li><code>&lt;video&gt;</code>: para exibir vídeos.</li>
+        <li><code>&lt;audio&gt;</code>: para exibir áudios.</li>
+      </ul>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tag-img">Tag img</h2>
+      <p>A tag <code>&lt;img&gt;</code> é usada para exibir imagens em uma página web.</p>
+      <p>O atributo <code>src</code> é usado para especificar o caminho da imagem a ser exibida, enquanto o atributo <code>alt</code> é usado para fornecer uma descrição alternativa da imagem, que é exibida caso a imagem não possa ser carregada.</p>
+      <p>Exemplo de uso da tag <code>&lt;img&gt;</code>:</p>
+      <pre>&lt;img src="caminho/para/imagem.jpg" alt="Descrição da imagem"&gt;</pre>
+      <p>como exemplo:</p>
+      <img src="https://www.w3schools.com/html/pic_trulli.jpg" alt="Foto de Trulli em uma paisagem italiana" width="500">
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tag-audio">Tag audio</h2>
+      <p>A tag <code>&lt;audio&gt;</code> é usada para exibir áudios em uma página web.</p>
+      <p>O atributo <code>src</code> é usado para especificar o caminho do arquivo de áudio a ser exibido, enquanto o atributo <code>controls</code> é usado para mostrar os controles de reprodução.</p>
+      <p>Exemplo de uso da tag <code>&lt;audio&gt;</code>:</p>
+      <pre>&lt;audio src="caminho/para/audio.mp3" controls&gt;&lt;/audio&gt;</pre>
+      <p>Como exemplo:</p>
+      <audio src="https://www.w3schools.com/html/horse.mp3" controls>
+        Seu navegador não suporta o elemento de áudio.
+      </audio>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tag-video">Tag video</h2>
+      <p>A tag <code>&lt;video&gt;</code> é usada para exibir vídeos em uma página web.</p>
+      <p>O atributo <code>src</code> é usado para especificar o caminho do arquivo de vídeo a ser exibido, enquanto o atributo <code>controls</code> é usado para mostrar os controles de reprodução.</p>
+      <p>Exemplo de uso da tag <code>&lt;video&gt;</code>:</p>
+      <pre>&lt;video src="caminho/para/video.mp4" controls&gt;&lt;/video&gt;</pre>
+      <p>como exemplo:</p>
+      <video src="https://www.w3schools.com/html/mov_bbb.mp4" controls width="500">
+        Seu navegador não suporta o elemento de vídeo.
+      </video>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tag-track">Tag track</h2>
+      <p>A tag <code>&lt;track&gt;</code> é usada para especificar faixas de legenda ou legendas para elementos de mídia como vídeos ou áudios.</p>
+      <p>Exemplo de uso da tag <code>&lt;track&gt;</code>:</p>
+      <pre>&lt;video src="caminho/para/video.mp4" controls&gt;
+  &lt;track src="caminho/para/legendas.vtt" kind="captions" srclang="pt" label="Português"&gt;
+&lt;/video&gt;</pre>
+      <p>como exemplo:</p>
+      <video src="https://www.w3schools.com/html/mov_bbb.mp4" controls width="500">
+        <track src="https://www.w3schools.com/html/mov_bbb.vtt" kind="captions" srclang="en" label="English">
+      </video> 
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tag-iframe">Tag iframe</h2>
+      <p>A tag <code>&lt;iframe&gt;</code> é usada para incorporar outra página web dentro da página atual, criando um quadro que exibe o conteúdo de outra URL.</p>
+      <p>Exemplo de uso da tag <code>&lt;iframe&gt;</code>:</p>
+      <pre>&lt;iframe src="https://www.exemplo.com" width="600" height="400"&gt;&lt;/iframe&gt;</pre>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+  </main>
+  <footer>
+    <p>Desafio: Criar uma Página Web Utilizando as Tags Aprendidas</p>
+  </footer>
+</body>
+</html>

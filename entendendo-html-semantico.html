@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explicação sobre HTML semântico, acessibilidade, SEO e estruturas semânticas usadas em páginas web.">
+  <title>Entendendo HTML Semântico</title>
+  <style>
+    body
+    {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #9e9e9e;
+      padding-left: 20px;
+    }
+  nav a
+    {
+      display: block;
+      margin: 4px 0;
+      text-decoration: none;
+      color: black;
+      margin:0px;
+      padding: 15px 5px;
+    }
+    a:hover
+    {
+      color: white;
+      background-color: darkgray;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="inicio">Entendendo <strong>HTML</strong> Semântico</h1>
+    <hr>
+    <nav aria-label="Menu de navegação">
+      <a href="index.html">Voltar ao Menu Principal</a>
+      <a href="#html-semantica"><strong>HTML</strong> - Semântica</a>
+      <a href="#mudancas-html5">Mudanças do <strong>HTML</strong> 5</a>
+      <a href="#acessibilidade">Acessibilidade</a>
+      <a href="#web-scraping">Web Scraping</a>
+      <a href="#main-header-footer">Main, Header e Footer</a>
+      <a href="#aside-section-nav">Aside, Section e Nav</a>
+      <a href="#article-blockquote-q">Article, Blockquote e Q</a>
+      <a href="#resenha-seo">Resenha Sobre SEO</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2 id="html-semantica"><strong>HTML</strong> - Semântica</h2>
+      <p>A semântica em <strong>HTML</strong> refere-se ao uso de tags que têm significado específico e descrevem a finalidade do conteúdo, melhorando a acessibilidade e o SEO.</p>
+      <p>Antigamente se separava o conteúdo usando tags genéricas como <code>&lt;div&gt;</code> e <code>&lt;span&gt;</code>, mas com a introdução do HTML5, foram adicionadas tags semânticas que ajudam a estruturar melhor o conteúdo da página.</p>
+      <p>Algumas das tags semânticas mais comuns incluem:</p>
+      <ul>
+        <li><code>&lt;header&gt;</code>: para definir o cabeçalho de uma página ou seção.</li>
+        <li><code>&lt;nav&gt;</code>: para definir a área de navegação da página.</li>
+        <li><code>&lt;main&gt;</code>: para definir o conteúdo principal da página.</li>
+        <li><code>&lt;article&gt;</code>: para definir um artigo ou conteúdo independente dentro da página.</li>
+        <li><code>&lt;section&gt;</code>: para definir uma seção genérica dentro da página.</li>
+        <li><code>&lt;aside&gt;</code>: para definir um conteúdo relacionado, mas separado do conteúdo principal, como uma barra lateral ou um bloco de informações adicionais.</li>
+        <li><code>&lt;footer&gt;</code>: para definir o rodapé de uma página ou seção.</li>
+      </ul>
+      <p>O uso de tags semânticas ajuda a melhorar a estrutura do documento, tornando-o mais fácil de entender para os usuários e para os mecanismos de busca, além de melhorar a acessibilidade para pessoas com deficiências.</p>
+      <a href="#inicio">Voltar ao Inicio</a> 
+    </section>
+    <section>
+      <h2 id="mudancas-html5">Mudanças do HTML 5</h2>
+      <p>O HTML5 trouxe várias melhorias em relação à semântica e à estruturação do conteúdo. Algumas das principais mudanças incluem:</p>
+      <ul>
+        <li>A introdução de tags semânticas que melhoram a estrutura e o significado do conteúdo.</li>
+        <li>Compatibilidade com dispositivos móveis e tecnologias de acessibilidade.</li>
+        <li>Recursos avançados para manipulação de multimídia, como áudio e vídeo.</li>
+      </ul>
+      <p><strong>Novos elementos semânticos:</strong> como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;aside&gt;</code> e <code>&lt;footer&gt;</code> foram introduzidos para melhorar a estruturação do conteúdo e a acessibilidade das páginas web.</p>
+      <p><strong>Elementos depreciados:</strong> como <code>&lt;font&gt;</code>, foram removidos para incentivar o uso de CSS para estilização e formatação do conteúdo, promovendo uma separação mais clara entre a estrutura e a apresentação das páginas web.</p>
+      <p><strong>Padrões:</strong> o padrão passou a ser doctype html, e a tag html passou a ser obrigatória, e o atributo lang passou a ser recomendado para melhorar a acessibilidade e a compreensão do conteúdo por parte dos mecanismos de busca e dos leitores de tela.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="acessibilidade">Acessibilidade</h2>
+      <p>A acessibilidade na web é fundamental para garantir que todos os usuários, independentemente de suas capacidades, possam acessar e utilizar o conteúdo de forma eficaz. O uso de tags semânticas no HTML5 contribui significativamente para melhorar a acessibilidade das páginas web.</p>
+      <p>As tags semânticas ajudam os leitores de tela a entender a estrutura e o significado do conteúdo, permitindo que os usuários com deficiências visuais naveguem e compreendam melhor as informações apresentadas.</p>
+      <p>Além disso, o uso de tags semânticas também melhora a experiência de navegação para usuários com deficiências cognitivas, auditivas e motoras, tornando o conteúdo mais acessível e fácil de usar para todos.</p>
+      <p>Para garantir a acessibilidade, é importante seguir as diretrizes de acessibilidade, como as WCAG (Web Content Accessibility Guidelines), e usar as tags semânticas de forma adequada para estruturar o conteúdo da página, além de fornecer alternativas textuais para imagens e outros elementos multimídia.</p>
+
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="web-scraping">Web Scraping</h2>
+      <p>O web scraping é uma técnica utilizada para extrair dados de páginas web. Com o uso de tags semânticas, é possível identificar e acessar elementos específicos de uma página de forma mais eficiente e precisa.</p>
+      <p> o google bot, faz a indexação das páginas web, para aparecerem nos resultados de busca.</p>
+      são aplicaçoes de web scraping:
+      <ul>
+        <li>Coleta de dados para análise de mercado.</li>
+        <li>Monitoramento de preços em sites de comércio eletrônico.</li>
+        <li>Extração de informações para pesquisa acadêmica.</li>
+        <li>Agregação de conteúdo para sites de notícias ou blogs.</li>
+      </ul>
+      <p>Pela entrega resultados estruturados, ou seja, os dados extraídos são organizados de forma que possam ser facilmente processados e analisados, como por exemplo em formato JSON ou CSV.</p>
+      <p>tem de ser usado de forma ética, respeitando as políticas de uso dos sites e evitando sobrecarregar os servidores com solicitações excessivas.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="main-header-footer">Main, Header e Footer</h2>
+      <p>Os elementos <code>&lt;main&gt;</code>, <code>&lt;header&gt;</code> e <code>&lt;footer&gt;</code> são tags semânticas que ajudam a estruturar o conteúdo de uma página web de forma mais clara e acessível.</p>
+      <p>só pode uma tag main por página., ela se relata ao conteúdo principal da página.</p>
+      <p>A tag <code>&lt;header&gt;</code> é usada para definir o cabeçalho de uma página ou seção, e geralmente contém elementos como o título da página, logotipo, menu de navegação e outras informações introdutórias.</p>
+      <p>A tag <code>&lt;footer&gt;</code> é usada para definir o rodapé de uma página ou seção, e geralmente contém informações como direitos autorais, links para políticas de privacidade, informações de contato e outras informações relacionadas ao final da página.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="aside-section-nav">Aside, Section e Nav</h2>
+      <p>A tag <code>&lt;aside&gt;</code> é usada para definir conteúdo que é secundário em relação ao conteúdo principal da página, como uma barra lateral com links relacionados ou anúncios.</p>
+      <p>A tag <code>&lt;section&gt;</code> é usada para definir uma seção de um documento, geralmente contendo um título e um conjunto de elementos relacionados.</p>
+      <p>A tag <code>&lt;nav&gt;</code> é usada para definir uma área de navegação, contendo links para outras páginas ou seções dentro do mesmo documento.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="article-blockquote-q">Article, Blockquote e Q</h2>
+      <p>A tag <code>&lt;article&gt;</code> é usada para definir um conteúdo independente e reutilizável, como um artigo em um blog ou uma notícia em um site.</p>
+      <p>A tag <code>&lt;blockquote&gt;</code> é usada para definir uma citação de outro autor, geralmente contendo um trecho de texto que é atribuído a outra pessoa.</p>
+      <p>A tag <code>&lt;q&gt;</code> é usada para definir uma citação curta dentro do conteúdo principal da página.</p>
+      <p>Quando um article está dentro de outro article, o article interno é considerado um artigo relacionado ao artigo externo, e pode ser usado para fornecer informações adicionais ou complementares ao conteúdo do artigo externo.</p>
+      <p>como por exemplo um  article pode ser uma pergunta, e o article interno pode ser a resposta para essa pergunta.</p>
+      <p>Os elementos <code>&lt;time&gt;</code> e <code>&lt;date&gt;</code> são usados para marcar datas e horários, e podem ser usados dentro de um article para fornecer informações adicionais sobre a data e hora de publicação do conteúdo.</p>
+      <p>O bloquote é usado para citação longa, e q é usado para citação curta.</p>
+      <p>O atributo <code>cite</code> é usado para fornecer a fonte da citação, e pode ser usado tanto no <code>blockquote</code> quanto no <code>q</code> para indicar a origem da citação.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="figure-figcaption-picture">Figure, Figcaption e Picture</h2>
+      <p>A tag <code>&lt;figure&gt;</code> é usada para definir um elemento de conteúdo independente, como uma imagem, diagrama ou ilustração.</p>
+      <p>A tag <code>&lt;figcaption&gt;</code> é usada para definir uma legenda para o conteúdo dentro de um elemento <code>&lt;figure&gt;</code>.</p>
+      <p>A tag <code>&lt;picture&gt;</code> é usada para fornecer uma maneira mais flexível de especificar diferentes versões de uma imagem para diferentes contextos.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="resenha-seo">Resenha - O que é SEO?</h2>
+      <p>SEO (Search Engine Optimization) é o processo de otimização de um site para melhorar sua visibilidade e classificação nos resultados dos motores de busca, como o Google.</p>
+      <p>O SEO envolve uma série de práticas e estratégias, como a otimização de palavras-chave, a criação de conteúdo de qualidade, a construção de backlinks e a melhoria da experiência do usuário no site.</p>
+      <p>O objetivo do SEO é aumentar o tráfego orgânico para um site, ou seja, o número de visitantes que chegam ao site por meio de resultados de busca não pagos, o que pode levar a um aumento nas conversões e no sucesso geral do site.</p>
+      <a href="#inicio">Voltar ao Inicio</a>  
+    </section>
+  </main>
+  <footer>
+    <p>Desafio: Criar uma Página Web Utilizando as Tags Aprendidas</p>
+  </footer>
+</body>
+</html>

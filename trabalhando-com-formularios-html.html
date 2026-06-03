@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exemplos de formulários HTML, com input, checkbox, radio, button, select e textarea.">
+  <title>Trabalhando com formulários HTML</title>
+  <style>
+    body
+    {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #9e9e9e;
+      padding-left: 20px;
+    }
+     nav a
+    {
+      display: block;
+      margin: 4px 0;
+      text-decoration: none;
+      color: black;
+      margin:0px;
+      padding: 15px 5px;
+    }
+    a:hover
+    {
+      color: white;
+      background-color: darkgray;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="inicio">Trabalhando com formulários <strong>HTML</strong></h1>
+    <hr>
+    <nav aria-label="Menu de navegação">
+      <a href="index.html">Voltar ao Menu Principal</a>
+      <a href="#tags-form">Tags Form</a>
+      <a href="#tags_input">Tag Input e Seus Tipos</a>
+      <a href="#checkbox-radio">Checkbox e Radio</a>
+      <a href="#button-tipos">Button e Seus Tipos</a>
+      <a href="#select-tipos">Select e Seus Tipos</a>
+      <a href="#textarea">Textarea</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2 id="tags-form">Tags Form</h2>
+      <p>A tag <code>&lt;form&gt;</code> é usada para criar um formulário em uma página web, permitindo que os usuários enviem dados para um servidor.</p>
+      <p>exemplo:</p>
+      <form>
+        <label for="nome-form1">Nome:</label>
+        <input type="text" id="nome-form1" name="nome-form1">
+        <br>
+        <label for="email-form1">Email:</label>
+        <input type="email" id="email-form1" name="email-form1">
+        <br>
+        <input type="submit" value="Enviar" disabled>
+      </form>
+      <p>O atributo action é usado para especificar a URL para onde os dados do formulário serão enviados</p>
+      <p>O método é usado para especificar o método HTTP a ser usado ao enviar os dados (geralmente "GET" ou "POST").</p>
+      <p>No método <strong>GET</strong>, os dados do formulário são enviados como parte da <mark>URL</mark>, enquanto no método <strong>POST</strong> os dados são enviados no corpo da requisição.</p>
+      <p>Os atributos <code>onclick</code>, <code>onsubmit</code> e <code>oninput</code> são usados para adicionar interatividade aos formulários, permitindo que ações sejam executadas quando o usuário interage com os elementos do formulário.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tags_input">Tag Input e Seus Tipos</h2>
+      <p>A tag <code>&lt;input&gt;</code> é usada para criar campos de entrada em um formulário, permitindo que os usuários insiram dados.</p>
+      <p>Existem vários tipos de campos de entrada, como por exemplo:</p>
+      <ul>
+        <li><input type="text"> <code>&lt;input type="text"&gt;</code>: para entrada de texto simples.</li>
+        <li><input type="email"> <code>&lt;input type="email"&gt;</code>: para entrada de endereços de email.</li>
+        <li><input type="password"> <code>&lt;input type="password"&gt;</code>: para entrada de senhas.</li>
+        <li><input type="number"> <code>&lt;input type="number"&gt;</code>: para entrada de números.</li>
+        <li><input type="date"><code>&lt;input type="date"&gt;</code>: para seleção de datas.</li>   
+      </ul>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="checkbox-radio">Checkbox e Radio</h2>
+      <p>O <code>&lt;input type="checkbox"&gt;</code> é usado para criar caixas de seleção, permitindo que os usuários selecionem uma ou mais opções de um conjunto.</p>
+      <p>O <code>&lt;input type="radio"&gt;</code> é usado para criar botões de opção, permitindo que os usuários selecionem apenas uma opção de um conjunto.</p>
+      <p>como exemplo:</p>
+      <form>
+        <fieldset>
+          <legend>Checkbox</legend>
+          <input type="checkbox" id="opcao1" name="opcoes[]" value="opcao1">
+          <label for="opcao1">Opção 1</label><br>
+          <input type="checkbox" id="opcao2" name="opcoes[]" value="opcao2">
+          <label for="opcao2">Opção 2</label><br>
+          <input type="checkbox" id="opcao3" name="opcoes[]" value="opcao3">
+          <label for="opcao3">Opção 3</label><br><br>
+        </fieldset>
+        <fieldset>
+          <legend>Radio</legend>
+          <input type="radio" id="radio1" name="grupo-radio" value="radio1">
+          <label for="radio1">Radio 1</label><br>
+          <input type="radio" id="radio2" name="grupo-radio" value="radio2">
+          <label for="radio2">Radio 2</label><br>
+          <input type="radio" id="radio3" name="grupo-radio" value="radio3">
+          <label for="radio3">Radio 3</label><br>
+        </fieldset>
+        <p>No caso dos botões de opção, é importante usar o mesmo valor para o atributo <code>name</code> em todos os botões do mesmo grupo, para garantir que apenas um botão possa ser selecionado por vez.</p>
+        <p>Além disso, usar [] para o atributo name dos checkboxes para indicar que eles fazem parte de um array de opções, permitindo que múltiplas opções sejam selecionadas e enviadas como um array para o servidor.</p>
+      </form>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="button-tipos">Button e Seus Tipos</h2>
+      <p>A tag <code>&lt;button&gt;</code> é usada para criar botões em um formulário, permitindo que os usuários executem ações específicas quando clicam neles.</p> 
+      <p>O botão do tipo <code>submit</code> é usado para enviar os dados do formulário para o servidor, enquanto o botão do tipo <code>reset</code> é usado para limpar os campos do formulário, retornando-os ao seu estado inicial.</p>
+      <p>O botão do tipo <code>button</code> é um botão genérico que não tem um comportamento padrão, permitindo que você defina a ação a ser executada quando o botão for clicado usando JavaScript.</p>
+      <p>O evento <code>onsubmit</code> é usado para executar uma função JavaScript quando o formulário é enviado, permitindo que você valide os dados do formulário ou execute outras ações antes de enviar os dados para o servidor.</p>
+      <p>como exemplo:</p>
+      <form onsubmit="return validarFormulario()">
+        <label for="nome-botao">Nome:</label>
+        <input type="text" id="nome-botao" name="nome-botao"><br><br>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+        <button type="button" onclick="alert('Botão de ação!')">Ação</button>
+      </form>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="select-tipos">Select e Seus Tipos</h2>
+      <p>A tag <code>&lt;select&gt;</code> é usada para criar uma lista suspensa em um formulário, permitindo que os usuários selecionem uma opção de um conjunto pré-definido.</p>
+      <p>Dentro da tag <code>&lt;select&gt;</code>, você pode usar a tag <code>&lt;option&gt;</code> para definir as opções disponíveis na lista suspensa. Cada opção é representada por uma tag <code>&lt;option&gt;</code>, e o valor da opção é definido pelo atributo <code>value</code>.</p>
+      <p>O atributo <code>multiple</code> pode ser adicionado à tag <code>&lt;select&gt;</code> para permitir que os usuários selecionem várias opções da lista suspensa. Quando o atributo <code>multiple</code> é usado, os usuários podem selecionar várias opções mantendo pressionada a tecla Ctrl (ou Command no Mac) enquanto clicam nas opções desejadas.</p>
+      <p>como exemplo:</p>
+      <form>
+        <label for="opcoes">Escolha uma opção:</label>
+        <select id="opcoes" name="opcoes">
+          <option value="opcao1">Opção 1</option>
+          <option value="opcao2">Opção 2</option>
+          <option value="opcao3">Opção 3</option>
+        </select><br><br>
+        <button type="submit">Enviar</button>
+      </form>
+      <a href="#inicio">Voltar ao Inicio</a> 
+    </section>
+    <section>
+      <h2 id="textarea">Textarea</h2>
+      <p>A tag <code>&lt;textarea&gt;</code> é usada para criar um campo de texto multilinha em um formulário, permitindo que os usuários insiram texto com várias linhas.</p>
+      <p>O atributo <code>rows</code> define o número de linhas visíveis no campo de texto, enquanto o atributo <code>cols</code> define o número de caracteres visíveis em cada linha.</p>
+      <p>Como exemplo:</p>
+      <form>
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="50"></textarea><br><br>
+        <button type="submit">Enviar</button>
+      </form>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+  </main>
+  <footer>
+    <p>Desafio: Criar uma Página Web Utilizando as Tags Aprendidas</p>
+  </footer>
+</body>
+</html>

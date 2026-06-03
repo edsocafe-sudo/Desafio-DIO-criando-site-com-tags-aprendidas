@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Introdução prática ao HTML, explicando tags, atributos, listas, links e estrutura de página.">
+  <title>Introdução ao HTML na prática</title>
+  <style>
+    body
+    {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #9e9e9e;
+      padding-left: 20px;
+    }
+   nav a
+    {
+      display: block;
+      margin: 4px 0;
+      text-decoration: none;
+      color: black;
+      margin:0px;
+      padding: 15px 5px;
+    }
+    a:hover
+    {
+      color: white;
+      background-color: darkgray;
+    }
+    pre
+    {
+      background-color: #f4f4f4;
+      padding: 10px;
+      border: 1px solid #ddd;
+      overflow-x: auto;
+      margin-right: 50%;
+    }
+    blockquote
+    {
+      border-left: 12px solid #1662a0;
+      padding-left: 10px;
+      margin-left: 0;
+      color: #a8a8a8;
+      background-color: #161616;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="titulo-principal">Introdução ao <strong>HTML</strong> na prática</h1>
+    <hr>
+    <nav aria-label="Menu de navegação">
+      <a href="index.html">Voltar ao Menu Principal</a>
+      <hr>
+      <a href="#estrutura">Estrutura básica do <strong>HTML</strong></a>
+      <a href="#tags">Falando sobre tags</a>
+      <a href="#atributos">Atributos das Tags</a>
+      <a href="#textos">Textos</a>
+      <a href="#listas">Listas Ordenadas e Não Ordenadas</a>
+      <a href="#links">Links</a>
+    </nav>
+  </header>
+  <main>
+    <section id="estrutura">
+      <h2>Estrutura básica do <strong>HTML</strong></h2>
+      <p>A estrutura básica de um documento <strong>HTML</strong> , inclui a <u>declaração de tipo de documento</u>,
+         a tag <code>&lt;html&gt;</code>, a tag <code>&lt;head&gt;</code> e a tag <code>&lt;body&gt;</code>.</p>
+      <p>tudo que está dentro da tag <code><mark>&lt;head&gt;</mark></code> são informações que são passadas para o navegador.</p>
+      <p>na tag <code>&lt;title&gt;</code> é exibido na aba do navegador o titulo da pagina.</p>
+      <p>tudo que está dentro da tag <code><mark>&lt;body&gt;</mark></code> é exibido no navegador.</p>
+      <p>Exemplo de estrutura básica:</p>
+      <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Introdução ao HTML na prática&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+      <a href="#titulo-principal">Voltar ao Inicio</a>
+    </section>
+    <section id="tags">
+      <h2>Falando sobre tags</h2>
+      <p>As tags no <strong>HTML</strong> são elementos que definem a estrutura e o conteúdo de uma página web.</p>
+      <p>geralmente as tags são compostas<mark> por uma tag de abertura, um conteúdo e uma tag de fechamento</mark>,
+       por exemplo: <code>&lt;h1&gt;Título&lt;/h1&gt;</code>.</p>
+        <p>existem tags que não possuem tag de fechamento, como por exemplo
+           a tag <i> <code>&lt;img&gt;</code></i>.</p>
+      <p>as tags podem ser aninhadas, ou seja, uma tag pode conter outra tag dentro dela, por exemplo:</p>
+      <pre>&lt;div&gt;
+  &lt;h1&gt;Título&lt;/h1&gt;
+&lt;/div&gt;</pre>  
+      <a href="#titulo-principal">Voltar ao Inicio</a>
+    </section>
+    <section id="atributos">
+      <h2>Atributos das Tags</h2>
+      <p>Os atributos das tags no <strong>HTML</strong> permitem adicionar informações adicionais aos elementos, como IDs, classes, URLs e muito mais.</p>
+      <p>Por exemplo:</p>
+      <p>paragrafo sem atributo</p>
+      <p style="color: blue;">paragrafo com atributo style="color: blue;"</p>
+      <p>alguns atributos são mais globais, ou seja, podem ser usados em várias tags, como por exemplo o atributo <code>id</code> e o atributo <code>class</code>.</p>
+      <p>e outros mais específicos, ou seja, só podem ser usados em determinadas tags, como por exemplo o atributo <code>src</code> e o atributo <code>alt</code>.</p>
+      <a href="#titulo-principal">Voltar ao Inicio</a>
+    </section>
+    <section id="textos">
+      <h2>Textos</h2>
+      <p>O <strong>HTML</strong> oferece várias tags para formatar e estruturar textos, como por exemplo:</p>
+      <ul>
+        <li><code>&lt;h1&gt;</code> a <code>&lt;h6&gt;</code>: para títulos e subtítulos.</li>
+        <li><code>&lt;p&gt;</code>: para parágrafos.</li>
+        <li><code>&lt;strong&gt;</code>: para destacar texto em negrito.</li>
+        <li><code>&lt;u&gt;</code>: para sublinhar texto.</li>
+        <li><code>&lt;mark&gt;</code>: para destacar texto com uma cor de fundo.</li>
+        
+      </ul>
+      <p>pa tag <code>&lt;blockquote&gt;</code> é usada para indicar uma citação, e pode incluir o atributo <code>cite</code> para fornecer a fonte da citação. Por exemplo:</p>
+      <p>exemplos de heading:</p>
+      <pre><code>&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+&lt;h4&gt;Heading 4&lt;/h4&gt;
+&lt;h5&gt;Heading 5&lt;/h5&gt;
+&lt;h6&gt;Heading 6&lt;/h6&gt;</code></pre>
+      <blockquote cite="http://www.worldwildlife.org/who/index.html">
+" For 50 years, WWF has been protecting the future of nature. The world's leading conservation organization, WWF works in 100 countries and is supported by 1.2 million members in the United States and close to 5 million globally. "
+</blockquote>
+      <a href="#titulo-principal">Voltar ao Inicio</a>
+    </section>
+    <section id="listas">
+      <h2>Listas Ordenadas e Não Ordenadas</h2>
+      <p>O <strong>HTML</strong> oferece várias tags para criar listas, como por exemplo:</p>
+      <ul>
+        <li><code>&lt;ul&gt;</code>: para listas não ordenadas (com marcadores).</li>
+        <li><code>&lt;ol&gt;</code>: para listas ordenadas (numeradas).</li>
+        <li><code>&lt;li&gt;</code>: para itens de lista.</li>
+      </ul>
+      <p>exemplo de lista não ordenada:</p>
+      <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+      <p>exemplo de lista ordenada:</p>
+      <ol>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ol>
+      <p>as listas podem ser aninhadas, ou seja, uma lista pode conter outra lista dentro dela, por exemplo:</p>
+      <ol>
+        <li>Item 1
+          <ul>
+            <li>Subitem 1.1</li>
+            <li>Subitem 1.2</li>
+          </ul>
+        </li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ol>
+      <a href="#titulo-principal">Voltar ao Inicio</a>
+      
+    </section>
+    <section id="links">
+      <h2>Links</h2>
+      <p>O <strong>HTML</strong> oferece a tag <code>&lt;a&gt;</code> para criar links, que podem ser usados para navegar entre páginas ou para acessar recursos externos.</p>
+      <p>Por exemplo:</p>
+      <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Acesse o Google</a>
+      <p><a href="#titulo-principal">Voltar ao Inicio</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>Desafio: Criar uma Página Web Utilizando as Tags Aprendidas</p>
+  </footer>
+</body>
+</html>

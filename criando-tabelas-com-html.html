@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tópicos sobre a criação de tabelas em HTML, uso de table, tr, td, th, thead, tbody e tfoot.">
+  <title>Criando Tabelas com HTML</title>
+  <style>
+    body
+    {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #9e9e9e;
+      padding-left: 20px;
+    }
+   nav a
+    {
+      display: block;
+      margin: 4px 0;
+      text-decoration: none;
+      color: black;
+      margin:0px;
+      padding: 15px 5px;
+    }
+    a:hover
+    {
+      color: white;
+      background-color: darkgray;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="inicio">Criando Tabelas com <strong>HTML</strong></h1>
+    <nav aria-label="Menu de navegação">
+      <a href="index.html">Voltar ao Menu Principal</a>
+      <a href="#tag-table">Tag table</a>
+      <a href="#tag-tr">Tag tr</a>
+      <a href="#tag-td-e-th">Tag td e th</a>
+      <a href="#tag-tbody-thead-e-tfoot">Tag tbody, thead e tfoot</a>
+      <a href="#estilizando-tabelas">Estilizando Tabelas</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2 id="tag-table">Tag table</h2>
+      <p>A tag <code>&lt;table&gt;</code> é usada para criar tabelas em uma página web.</p>
+      <p>Alguns atributos importantes da tag <code>&lt;table&gt;</code> incluem:</p>
+      <ul>
+        <li><code>border</code>: para definir a largura da borda da tabela.</li>
+        <li><code>cellpadding</code>: para definir o espaço entre o conteúdo das células e as bordas das células.</li>
+        <li><code>cellspacing</code>: para definir o espaço entre as células da tabela.</li>
+        <li><code>width</code>: para definir a largura da tabela.</li>
+        <li><code>height</code>: para definir a altura da tabela.</li> 
+      </ul>
+        <p>Exemplo de uso da tag <code>&lt;table&gt;</code>:</p>
+        <table border="1" cellpadding="10" cellspacing="0">
+          <caption>Tabela de exemplo com nome, idade e cidade.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Nome</th>
+              <th scope="col">Idade</th>
+              <th scope="col">Cidade</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ana</td>
+              <td>25</td>
+              <td>São Paulo</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">Total: 3</td>
+            </tr>
+          </tfoot>
+        </table>
+
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tag-tr">Tag tr</h2>
+      <p>A tag <code>&lt;tr&gt;</code> é usada para criar linhas em uma tabela.</p>
+      <p>Dentro de uma linha, você pode usar as tags <code>&lt;th&gt;</code> para criar células de cabeçalho e as tags <code>&lt;td&gt;</code> para criar células de dados.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tag-td-e-th">Tag td e th</h2>
+      <p>A tag <code>&lt;th&gt;</code> é usada para criar células de cabeçalho em uma tabela.</p>
+      <p>A tag <code>&lt;td&gt;</code> é usada para criar células de dados em uma tabela.</p>
+      <p>Para questões de acessibilidade, é recomendado usar a tag <code>&lt;th&gt;</code> para as células de cabeçalho, pois isso ajuda os leitores de tela a identificar corretamente as informações na tabela.</p>
+      <p>Além de ser recomendado usar nomes curtos e descritivos para as células de cabeçalho, para facilitar a compreensão dos dados na tabela.</p>
+      <p>A descrição mais detalhada deve ser usada dentro do atributo <code>title</code> para fornecer informações adicionais sobre o conteúdo da célula, que pode ser exibida como uma dica de ferramenta quando o usuário passa o mouse sobre a célula.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="tag-tbody-thead-e-tfoot">Tag tbody, thead e tfoot</h2>
+      <p>A tag <code>&lt;thead&gt;</code> é usada para agrupar as células de cabeçalho de uma tabela.</p>
+      <p>A tag <code>&lt;tbody&gt;</code> é usada para agrupar as células de dados de uma tabela.</p>
+      <p>A tag <code>&lt;tfoot&gt;</code> é usada para agrupar as células de rodapé de uma tabela.</p>
+      <p>Essas tags ajudam a organizar a estrutura da tabela e podem ser usadas para aplicar estilos específicos a cada seção da tabela usando CSS.</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="estilizando-tabelas">Estilizando Tabelas</h2>
+      <p>As tabelas podem ser estilizadas usando CSS para melhorar a aparência e a legibilidade dos dados.</p>
+      <p>Algumas propriedades CSS comuns para estilizar tabelas incluem:</p> 
+      <ul>
+        <li><code>border</code>: para definir a borda da tabela e das células.</li>
+        <li><code>background-color</code>: para definir a cor de fundo da tabela ou das células.</li>
+        <li><code>color</code>: para definir a cor do texto nas células.</li>
+        <li><code>padding</code>: para definir o espaço interno das células.</li>
+        <li><code>text-align</code>: para alinhar o texto dentro das células.</li>
+      </ul>
+      exemplo de estilização de tabela usando CSS:
+      <style>
+        #table_estilizada
+        {
+          border-collapse: collapse;
+          width: 100%;
+        }
+        .header_th, .data_td, .footer_td
+        {
+          border: 1px solid #ddd;
+          padding: 8px;
+        }
+        .header_th
+        {
+          background-color: #f2f2f2;
+          text-align: left;
+        }
+        .data_td
+        {
+          background-color: #ffffff;
+        }
+        .footer_td
+        {
+          background-color: #f2f2f2;
+        }
+        tbody .linha:nth-child(even)
+        {
+          background-color: #916565;
+        }
+        .linha:hover
+        {
+          background-color: #a85151;
+        }
+      </style>
+      <table id="table_estilizada">
+        <thead>
+          <tr>
+            <th colspan="3" bgcolor="#f2f2f2">Tabela de Produtos</th>
+          </tr> 
+          <tr class="header">
+            <th class="header_th">Produto</th>
+            <th class="header_th">Preço</th>
+            <th class="header_th">Quantidade</th>
+          </tr>
+        </thead>
+        <tbody >
+          <tr class="linha">
+            <td class="data_td">Notebook</td>
+            <td class="data_td">R$ 2500,00</td>
+            <td class="data_td">10</td>
+          </tr>
+          <tr class="linha">
+            <td class="data_td">Smartphone</td>
+            <td class="data_td">R$ 1500,00</td>
+            <td class="data_td">20</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr class="footer">
+            <td class="footer_td" colspan="3">Total de Produtos: 2</td>
+          </tr>
+        </tfoot>
+      </table>
+      <a href="#inicio">Voltar ao Inicio</a>  
+      </section>
+  </main>
+  <footer>
+    <p>Desafio: Criar uma Página Web Utilizando as Tags Aprendidas</p>
+  </footer>
+</body>
+</html>

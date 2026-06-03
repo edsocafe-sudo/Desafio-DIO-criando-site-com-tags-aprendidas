@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dicas de formatação de texto, uso de div, span, fieldset, iframe e boas práticas de HTML semântico.">
+  <title>Estruturando seu HTML + formatações</title>
+  <style>
+    body
+    {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #9e9e9e;
+      padding-left: 20px;
+    }
+    nav a
+    {
+      display: block;
+      margin: 4px 0;
+      text-decoration: none;
+      color: black;
+      margin:0px;
+      padding: 15px 5px;
+    }
+    a:hover
+    {
+      color: white;
+      background-color: darkgray;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="inicio">Estruturando seu <strong>HTML</strong> + formatações</h1>
+    <hr>
+    <nav aria-label="Menu de navegação">
+      <a href="index.html">Voltar ao Menu Principal</a>
+      <a href="#formatando-textos">Formatando Textos - Parte 1</a>
+      <a href="#formatando-textos-parte-2">Formatando Textos - Parte 2</a>
+      <a href="#div-span">Div e Span</a>
+      <a href="#fieldsets">Fieldsets</a>
+      <a href="#embeds">Embeds</a>
+      <a href="#iframes">Iframes</a>
+      <a href="#resenha-sobre-cores">Resenha Sobre Cores</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2 id="formatando-textos">Formatando Textos - Parte 1</h2>
+      <p>As tags de formatação de texto no <strong>HTML</strong> permitem que você estilize e destaque partes específicas do conteúdo, melhorando a legibilidade e a apresentação visual da página web.</p>
+      <p>Algumas das tags de formatação de texto mais comuns incluem:</p>
+      <ul>
+        <li><code>&lt;strong&gt;</code>: para destacar texto em negrito, indicando ênfase forte.</li>
+        <li><code>&lt;em&gt;</code>: para destacar texto em itálico, indicando ênfase leve.</li>
+        <li><code>&lt;mark&gt;</code>: para destacar texto com uma cor de fundo, indicando destaque ou relevância.</li>
+        <li><code>&lt;del&gt;</code>: para indicar que um texto foi removido ou está desatualizado, geralmente exibido com um risco horizontal.</li>
+        <li><code>&lt;ins&gt;</code>: para indicar que um texto foi adicionado ou atualizado, geralmente exibido com um sublinhado.</li>
+        <li><code>&lt;sub&gt;</code>: para exibir texto em formato de subscrito, geralmente usado para fórmulas químicas ou matemáticas.</li>
+        <li><code>&lt;sup&gt;</code>: para exibir texto em formato de sobrescrito, geralmente usado para expoentes ou notas de rodapé.</li>
+        <li><code>&lt;blockquote&gt;</code>: para exibir um bloco de texto citado, geralmente com recuo e itálico.</li>
+        <li><code>&lt;small&gt;</code>: para exibir texto em tamanho menor, geralmente usado para legenda ou informações adicionais.</li>
+      </ul>
+      <p> como exemplo: </p>
+      <p><strong>Texto em negrito</strong></p>
+      <p><em>Texto em itálico</em></p>
+      <p><mark>Texto destacado</mark></p>
+      <p><del>Texto removido</del></p>
+      <p><ins>Texto adicionado</ins></p>
+      <p>H<sub>2</sub>O</p>
+      <p>E = mc<sup>2</sup></p>
+      <blockquote>
+        <p>Este é um exemplo de citação em bloco.</p> 
+      </blockquote>
+      <p><small>Este é um exemplo de texto em tamanho menor.</small></p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="formatando-textos-parte-2">Formatando Textos - Parte 2</h2>
+      <p>Esta é a segunda parte sobre formatando textos em <strong>HTML</strong>.</p>
+      <p>A tag <code>&lt;font&gt;</code> é usada para especificar a fonte, o tamanho e a cor do texto (embora seja obsoleta em HTML5).</p>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="div-span">Div e Span</h2>
+      <p>A tag <code>&lt;div&gt;</code> é usada para criar um contêiner genérico em uma página web, permitindo que você agrupe outros elementos e aplique estilos ou scripts a eles.</p>
+      <p>A tag <code>&lt;span&gt;</code> é usada para criar um contêiner inline, permitindo que você aplique estilos ou scripts a uma parte específica do texto.</p>
+      <p>como exemplo: <span style="color: red;">Este texto está em vermelho.</span></p>
+      <div style="background-color: yellow; padding: 10px;">
+        <p>Este é um exemplo de div com fundo amarelo.</p>
+  </div>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="fieldsets">Fieldsets</h2>
+      <p>A tag <code>&lt;fieldset&gt;</code> é usada para agrupar elementos relacionados em um formulário, criando uma borda ao redor dos elementos e um título opcional.</p>
+      <p>como exemplo:</p>
+      <form> 
+        <fieldset> 
+          <legend>Informações Pessoais</legend> 
+          <label for="nome">Nome:</label> 
+          <input type="text" id="nome" name="nome"><br><br> 
+          <label for="email">Email:</label> 
+          <input type="email" id="email" name="email"><br><br> 
+          <input type="submit" value="Enviar"> 
+        </fieldset>
+      </form>
+      <a href="#inicio">Voltar ao Inicio</a>
+    </section>
+    <section>
+      <h2 id="embeds">Embeds</h2>
+      <p>A tag <code>&lt;embed&gt;</code> é usada para incorporar conteúdo externo em uma página web, como vídeos, áudios ou outros documentos.</p>
+      <p>Hoje ela não é tão utilizada, pois existem outras tags mais específicas para cada tipo de mídia, como por exemplo a tag <code>&lt;video&gt;</code> para vídeos e a tag <code>&lt;audio&gt;</code> para áudios.</p>  
+      <p>A tag <code>&lt;frameset&gt;</code> é usada para definir um conjunto de frames em uma página web (embora seja obsoleta em HTML5).</p>
+           
+      <a href="#inicio">Voltar ao Inicio</a>    
+    </section>
+    <section>
+      <h2 id="iframes">Iframes</h2>
+      <p>A tag <code>&lt;iframe&gt;</code> é usada para incorporar outra página web dentro da página atual, criando um quadro que exibe o conteúdo de outra URL.</p>
+      <p>como exemplo:</p>
+      <iframe src="https://www.example.com" width="600" height="400"></iframe>
+      <a href="#inicio">Voltar ao Inicio</a> 
+    </section>
+    <section>
+      <h2 id="resenha-sobre-cores">Resenha Sobre Cores</h2>
+      <p>As cores em <strong>HTML</strong> podem ser especificadas usando nomes de cores, valores hexadecimais ou valores RGB.</p>
+      <p>Os nomes de cores são palavras-chave que representam cores específicas, como "red", "blue" ou "green".</p>
+      <p>Os valores hexadecimais são representados por um símbolo de cerquinha (#) seguido por seis dígitos hexadecimais, onde os dois primeiros dígitos representam a quantidade de vermelho, os dois dígitos seguintes representam a quantidade de verde e os dois últimos dígitos representam a quantidade de azul. Por exemplo, #FF0000 representa a cor vermelha.</p>
+      <p>Os valores RGB são representados por três números separados por vírgulas, onde o primeiro número representa a quantidade de vermelho, o segundo número representa a quantidade de verde e o terceiro número representa a quantidade de azul. Por exemplo, rgb(255, 0, 0) representa a cor vermelha.</p>
+      <a href="#inicio">Voltar ao Inicio</a>  
+    </section>
+  </main>
+  <footer>
+    <p>Desafio: Criar uma Página Web Utilizando as Tags Aprendidas</p>
+  </footer>
+</body>
+</html>
